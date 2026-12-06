@@ -3,8 +3,8 @@ null,
 {"id":1,"expanded":true,"name":"starting lab","order":1,"parentId":0,"scrollX":571,"scrollY":360.5},
 {"id":2,"expanded":true,"name":"lab corridor","order":2,"parentId":1,"scrollX":0,"scrollY":0,"quick":false},
 {"id":3,"expanded":true,"name":"corridor1","order":3,"parentId":2,"scrollX":0,"scrollY":0,"quick":false},
-{"id":4,"expanded":true,"name":"corridor2","order":4,"parentId":3,"scrollX":0,"scrollY":0,"quick":false},
-{"id":5,"expanded":true,"name":"corridor3","order":5,"parentId":4,"scrollX":0,"scrollY":0,"quick":false},
+{"id":4,"expanded":true,"name":"corridor2","order":4,"parentId":3,"scrollX":228.4,"scrollY":155.4,"quick":false},
+{"id":5,"expanded":true,"name":"corridor3","order":5,"parentId":4,"scrollX":228.4,"scrollY":147.4,"quick":false},
 {"id":6,"expanded":true,"name":"corridor4","order":6,"parentId":5,"scrollX":0,"scrollY":0,"quick":false},
 {"id":7,"expanded":false,"name":"ending map","order":7,"parentId":6,"scrollX":0,"scrollY":0,"quick":false}
 ]
